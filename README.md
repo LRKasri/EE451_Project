@@ -1,7 +1,7 @@
-# When Does Parallelism Pay for Small-Model Serving? The Per-Iteration Floor Decides
+# When Does Parallelism Pay for Small-Model Serving?
 
-This repo contains the code for our EE/CSCI 451 (University of Southern California, Fall 2026) final project
-report "*When Does Parallelism Pay for Small-Model Serving? The Per-Iteration Floor Decides*" by Puquan Pan and
+This repo contains the code for our EE/CSCI 451 (USC, Fall 2026) final project
+report by Puquan Pan and
 Xuanyi Zhang.
 
 > **Summary:** *We build a local retrieval-augmented question-answering server for small LLMs (Qwen3 0.6B, 1.7B
