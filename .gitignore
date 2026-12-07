@@ -1,0 +1,8 @@
+.venv/
+models/
+method/models_dl/
+artifacts/
+data/
+results/
+__pycache__/
+*.pyc
